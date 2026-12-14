@@ -13,18 +13,17 @@ export function Navbar({
 }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const initials = brandName
-    .split(' ')
-    .map((part) => part[0])
-    .join('')
-    .slice(0, 2)
-    .toUpperCase();
-
   return (
     <header className="site-header no-print">
       <div className="container-shell header-inner">
         <a href="#home" className="brand-logo" onClick={() => setMobileOpen(false)}>
-          <span className="brand-mark">{initials || 'B'}</span>
+          <span className="brand-mark" style={{ overflow: 'hidden', padding: 0 }}>
+            <img
+              src="/cyber-icon.png"
+              alt={brandName}
+              style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+            />
+          </span>
           <span>{brandName}</span>
         </a>
 

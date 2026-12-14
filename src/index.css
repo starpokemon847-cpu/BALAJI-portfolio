@@ -26,13 +26,16 @@ html {
   scroll-padding-top: 5rem;
 }
 
+html,
 body {
   margin: 0;
+  width: 100%;
+  max-width: 100%;
   font-family: var(--font-sans);
   background-color: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 h1,
@@ -104,7 +107,9 @@ img {
 /* Utility layout & visual polish */
 .portfolio-bg {
   position: relative;
+  width: 100%;
   min-height: 100vh;
+  overflow-x: clip;
   background:
     radial-gradient(circle at 12% 10%, rgba(168, 85, 247, 0.18), transparent 40%),
     radial-gradient(circle at 88% 18%, rgba(139, 92, 246, 0.14), transparent 38%),
@@ -127,9 +132,9 @@ img {
 
 .container-shell {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1380px;
   margin-inline: auto;
-  padding-inline: 1.25rem;
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
 }
 
 .glass-card {
