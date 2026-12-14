@@ -10,12 +10,12 @@ import type {
 
 export const FALLBACK_PROFILE: Profile = {
   id: 'default-profile',
-  full_name: 'Balaji L.',
+  full_name: 'Balaji L',
   headline: 'Cybersecurity Undergraduate & Full-Stack Developer',
   tagline:
     'Combining secure software development with practical cybersecurity knowledge—from vulnerability assessment and CTFs to full-stack web & mobile apps.',
   about_bio:
-    "I'm Balaji L., a Cybersecurity undergraduate pursuing a Bachelor of Engineering in Computer Science and Engineering (Cyber Security) at New Prince Shri Bhavani College of Engineering and Technology, Chennai. I'm passionate about cybersecurity, ethical hacking, full-stack development, and exploring emerging technologies.",
+    "I'm Balaji L, a Cybersecurity undergraduate pursuing a Bachelor of Engineering in Computer Science and Engineering (Cyber Security) at New Prince Shri Bhavani College of Engineering and Technology, Chennai. I'm passionate about cybersecurity, ethical hacking, full-stack development, and exploring emerging technologies.",
   about_extended:
     'My technical interests include network security, web application security, vulnerability assessment, programming, and database management, with hands-on experience using Burp Suite, Nmap, Ghidra, Apktool, and Hydra. I actively participate in Capture The Flag (CTF) competitions, hackathons, and technical events to sharpen my problem-solving abilities, while building web and mobile applications.',
   location: 'Chennai, India',
